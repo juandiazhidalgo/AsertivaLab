@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Header } from './components/Header';
 import { AnalysisConsole } from './components/AnalysisConsole';
 import { AnalysisResults } from './components/AnalysisResults';
@@ -130,6 +131,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-stone-50 flex flex-col font-sans">
+      <Analytics />
       <Header
         onOpenMethodology={() => setIsMethodologyOpen(true)}
         onOpenHistory={() => setIsHistoryOpen(true)}
