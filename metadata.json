@@ -1,0 +1,6 @@
+{
+  "name": "AsertivaLab - Análisis Crítico del Discurso",
+  "description": "Evaluador lingüístico de sesgos reactivos y transformador a comunicación asertiva, empatía estratégica y resolución.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
